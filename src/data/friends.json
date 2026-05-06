@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Mitchell",
+    "picture": "https://i.pravatar.cc/150?img=47",
+    "email": "sarah.mitchell@gmail.com",
+    "days_since_contact": 18,
+    "status": "overdue",
+    "tags": ["college", "close friend"],
+    "bio": "Met during freshman orientation at university. We bonded over late-night study sessions and terrible cafeteria food. She's now a pediatric nurse in Boston.",
+    "goal": 14,
+    "next_due_date": "2025-07-10"
+  },
+  {
+    "id": 2,
+    "name": "James Okafor",
+    "picture": "https://i.pravatar.cc/150?img=68",
+    "email": "james.okafor@outlook.com",
+    "days_since_contact": 5,
+    "status": "on-track",
+    "tags": ["work", "mentor"],
+    "bio": "My former manager who taught me how to lead with empathy. Now runs his own design consultancy in Lagos. We still do monthly catch-ups over coffee calls.",
+    "goal": 30,
+    "next_due_date": "2025-08-01"
+  },
+  {
+    "id": 3,
+    "name": "Priya Sharma",
+    "picture": "https://i.pravatar.cc/150?img=45",
+    "email": "priya.sharma@yahoo.com",
+    "days_since_contact": 11,
+    "status": "almost due",
+    "tags": ["childhood", "family friend"],
+    "bio": "We grew up on the same street and practically grew up in each other's houses. Despite living in different countries now, we never miss each other's birthdays.",
+    "goal": 14,
+    "next_due_date": "2025-07-18"
+  },
+  {
+    "id": 4,
+    "name": "Marcus Leung",
+    "picture": "https://i.pravatar.cc/150?img=65",
+    "email": "marcus.leung@protonmail.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["hobby", "gym buddy"],
+    "bio": "We met at a powerlifting meet in 2022. He coached me through my first competition and we've been workout partners ever since. Huge anime fan.",
+    "goal": 7,
+    "next_due_date": "2025-07-12"
+  },
+  {
+    "id": 5,
+    "name": "Elena Vasquez",
+    "picture": "https://i.pravatar.cc/150?img=48",
+    "email": "elena.vasquez@gmail.com",
+    "days_since_contact": 25,
+    "status": "overdue",
+    "tags": ["college", "travel buddy"],
+    "bio": "My study-abroad roommate in Madrid. We explored 12 countries together during that year. She's passionate about sustainable fashion and runs a small ethical brand.",
+    "goal": 21,
+    "next_due_date": "2025-07-05"
+  },
+  {
+    "id": 6,
+    "name": "Daniel Acheampong",
+    "picture": "https://i.pravatar.cc/150?img=70",
+    "email": "daniel.a@gmail.com",
+    "days_since_contact": 8,
+    "status": "on-track",
+    "tags": ["work", "close friend"],
+    "bio": "We were co-founders in a startup that pivoted three times before finding its footing. After leaving the company, our friendship got even stronger. Great at BBQ.",
+    "goal": 14,
+    "next_due_date": "2025-07-22"
+  },
+  {
+    "id": 7,
+    "name": "Amara Diallo",
+    "picture": "https://i.pravatar.cc/150?img=49",
+    "email": "amara.diallo@hotmail.com",
+    "days_since_contact": 13,
+    "status": "almost due",
+    "tags": ["childhood", "close friend"],
+    "bio": "Best friend since 3rd grade. We've been through everything together — graduations, heartbreaks, career changes. She's now a civil rights lawyer in New York.",
+    "goal": 14,
+    "next_due_date": "2025-07-16"
+  },
+  {
+    "id": 8,
+    "name": "Tom Nakamura",
+    "picture": "https://i.pravatar.cc/150?img=66",
+    "email": "tom.nakamura@gmail.com",
+    "days_since_contact": 30,
+    "status": "overdue",
+    "tags": ["work", "ex-colleague"],
+    "bio": "Former lead engineer at my last company. Taught me so much about system design and clean code. He moved to Kyoto to work remotely. Big tea ceremony enthusiast.",
+    "goal": 21,
+    "next_due_date": "2025-06-28"
+  }
+]
